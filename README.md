@@ -2,7 +2,7 @@
 
 ![24 tests, 1 survived](BTC-Weekend-Stretch/charts/thumbnail.png)
 
-The strategy from my video **My Psychologist Made Me Share My Only Surviving Bitcoin Weekend Strategy**.
+The strategy from my video **I Tested 24 Bitcoin and Crypto Weekend Strategies. Only One Survived**.
 
 I ran 24 backtests on weekend crypto strategies. This is the only one I kept. It is a small, fragile edge, not a money machine. Here are the exact rules, the code and every trade, so you can try to break it.
 
